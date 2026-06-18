@@ -1,0 +1,26 @@
+
+> token-site@1.0.0 dev
+> next dev --hostname 0.0.0.0
+
+   ▲ Next.js 15.5.19
+   - Local:        http://localhost:3000
+   - Network:      http://0.0.0.0:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 7.6s
+ ○ Compiling / ...
+ ✓ Compiled / in 9.1s (594 modules)
+ ✓ Compiled in 3.9s (247 modules)
+ GET / 200 in 160ms
+ GET / 200 in 180ms
+ GET / 200 in 397ms
+ GET / 200 in 347ms
+ GET / 200 in 220ms
+ ⚠ Cross origin request detected from stale-nails-drive.loca.lt to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 437ms
+ GET / 200 in 1791ms
+ GET / 200 in 822ms
+ ⚠ Cross origin request detected from 127.0.0.1 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins

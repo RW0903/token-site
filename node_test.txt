@@ -1,0 +1,3 @@
+Server batch file started at 2026/06/17 ÖÜÈı 16:31:34.41 
+v24.16.0
+PATH test done 
